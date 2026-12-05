@@ -1,0 +1,5 @@
+{
+  "config.jade.plugin_crazyspawners.spawner": "Crazy Spawners: stato dello spawner",
+  "jade.crazyspawners.progress": "Scavato: %s",
+  "jade.crazyspawners.loot": "Mob con loot rimasti: %s"
+}

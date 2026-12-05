@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.uozzi.crazyspawners.compatmixin",
+  "plugin": "net.uozzi.crazyspawners.compat.CompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ars_nouveau.BlockUtilMixin",
+    "ars_nouveau.DrygmyTileMixin",
+    "twilightforest.SinisterSpawnerLogicMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

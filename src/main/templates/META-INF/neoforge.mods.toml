@@ -1,0 +1,79 @@
+
+modLoader="javafml" #mandatory
+
+loaderVersion="${loader_version_range}" #mandatory
+
+license="${mod_license}"
+
+[[mods]] #mandatory
+
+modId="${mod_id}" #mandatory
+
+version="${mod_version}" #mandatory
+
+displayName="${mod_name}" #mandatory
+
+authors="Uozzi"
+
+# Server-side only: players can join without the mod installed.
+displayTest="IGNORE_ALL_VERSION"
+
+description='''
+A mod that overhaul spawner blocks.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+# Mixins into optional mods, only applied when that mod is installed.
+[[mixins]]
+config="${mod_id}.compat.mixins.json"
+
+#[[accessTransformers]]
+#file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="[${neo_version},)" #mandatory
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: Crazy Spawners works without Ars Nouveau.
+[[dependencies.${mod_id}]]
+    modId="ars_nouveau"
+    type="optional"
+    versionRange="[5.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: Jade shows the spawner's state when installed.
+[[dependencies.${mod_id}]]
+    modId="jade"
+    type="optional"
+    versionRange="[15.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: with Apothic Enchanting (Apotheosis), Miner's Fervor is toned down on spawners.
+[[dependencies.${mod_id}]]
+    modId="apothic_enchanting"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: Twilight Forest's sinister spawner gets the same spawner mechanics.
+[[dependencies.${mod_id}]]
+    modId="twilightforest"
+    type="optional"
+    versionRange="[4.0,)"
+    ordering="NONE"
+    side="BOTH"
